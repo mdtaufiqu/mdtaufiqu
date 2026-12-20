@@ -1,103 +1,158 @@
-<!-- 🌸 Responsive Pink GitHub Profile README -->
-
 <div align="center">
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Pink welcome banner"/>
-  </picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071426,50:123B68,100:06B6D4&text=MD%20TAUFIQUE&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20AI%20%7C%20MACHINE%20LEARNING&descAlignY=60&descSize=15&animation=fadeIn"/>
 
-  <h1>Hey there, I'm [MD TAUFIQUE] 👋</h1>
+# Hey there, I'm Md Taufique 👋
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Data+Science+Enthusiast+%F0%9F%93%8A;Machine+Learning+Developer+%F0%9F%A4%96;Python+%7C+SQL+%7C+Data+Analytics;Turning+Data+Into+Insights+%E2%9C%A8" alt="Typing SVG"/>
-  </a>
+### Aspiring Data Scientist | AI & ML Enthusiast
 
-  <br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Turning+Data+Into+Insights+%F0%9F%93%8A;Building+Intelligent+ML+Solutions+%F0%9F%A4%96;Python+%7C+SQL+%7C+Data+Science;Learning+%7C+Building+%7C+Growing+%F0%9F%9A%80" alt="Typing SVG"/>
 
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=PROFILE%20VIEWS&color=EF93C4&style=for-the-badge" alt="Profile views"/>
-  <a href="https://github.com/[YOUR_USERNAME]?tab=followers">
-    <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="GitHub followers"/>
-  </a>
-  <a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-    <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Total%20Stars&style=for-the-badge&color=FF69B4&labelColor=1a1b27" alt="GitHub stars"/>
-  </a>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=mdtaufaiq&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS"/>
+
+<a href="https://github.com/mdtaufaiq?tab=followers">
+<img src="https://img.shields.io/github/followers/mdtaufaiq?style=for-the-badge&logo=github&color=2563EB&labelColor=071426"/>
+</a>
+
+<a href="https://github.com/mdtaufaiq?tab=repositories">
+<img src="https://img.shields.io/github/stars/mdtaufaiq?style=for-the-badge&logo=github&color=8B5CF6&labelColor=071426"/>
+</a>
 
 </div>
 
 ---
 
-## 🌸 About Me
+## 👨‍💻 About Me
 
 <table>
-  <tr>
-    <td width="65%" valign="middle">
-      <h3>✨ Hello, World!</h3>
-      <p>
-        I'm <b>[Md Taufique]</b>, a passionate <b>[Data Scients]</b> interested in
-        building meaningful projects and solving real-world problems through technology.
-      </p>
-      <ul>
-        <li>🎓 Currently pursuing <b>[CSE(AI & DS]</b> at <b>[DESH BHAGAT UNIVERSITY]</b>.</li>
-        <li>📊 Interested in Data Science, Machine Learning & AI.</li>
-        <li>💻 Working with Python, SQL and Data Analytics.</li>
-        <li>🌱 Currently learning [Machine learning].</li>
-        <li>🚀 Building projects that turn ideas into reality.</li>
-        <li>🎯 Goal: Become a skilled [Data science].</li>
-        <li>💬 Ask me about Python, SQL, ML and Data Science.</li>
-      </ul>
-      <p><i>"Learning every day, building every step, growing every moment."</i></p>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://github.com/[YOUR_USERNAME]/[YOUR_USERNAME]/raw/main/assets/profile.gif" width="100%" alt="Profile animation"/>
-    </td>
-  </tr>
+<tr>
+<td width="65%" valign="middle">
+
+I'm **Md Taufique**, a B.Tech student specializing in **Computer Science Engineering (AI & Data Science)** at **Desh Bhagat University**.
+
+I'm passionate about exploring data, developing intelligent systems, and solving real-world problems using technology.
+
+- 🎓 B.Tech CSE (AI & Data Science)
+- 🏫 Desh Bhagat University
+- 📊 Interested in Data Science & Data Analytics
+- 🤖 Exploring Machine Learning and Artificial Intelligence
+- 💻 Working with Python, SQL and C++
+- 🗄️ Learning database management with PostgreSQL
+- 🚀 Building practical, real-world projects
+- 🎯 Aspiring to become a Data Scientist
+
+**My philosophy:** Learn continuously. Build consistently. Improve every day.
+
+</td>
+<td width="35%" align="center">
+
+<img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" width="180" alt="Data Science illustration"/>
+
+<br/>
+
+**Think • Analyze • Create**
+
+</td>
+</tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technical Skills
 
 <div align="center">
 
-  <h3>💻 Programming Languages</h3>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js&theme=light" alt="Programming languages"/>
+### Programming Languages
 
-  <h3>📊 Data Science & Machine Learning</h3>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow&theme=light" alt="Data science tools"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,java&theme=dark"/>
 
-  <h3>🗄️ Database & Development</h3>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,jupyter&theme=light" alt="Development tools"/>
+### Data Science & Machine Learning
 
-  <h3>🌐 Web Technologies</h3>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs&theme=light" alt="Web technologies"/>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow&theme=dark"/>
+
+### Database & Tools
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,jupyter&theme=dark"/>
+
+### Data Visualization & Web
+
+<img src="https://skillicons.dev/icons?i=matplotlib,html,css,js&theme=dark"/>
 
 </div>
 
 ---
 
-## 📈 GitHub Statistics
+## 🧠 Areas of Interest
 
 <div align="center">
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&count_private=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub statistics"/>
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top languages"/>
-
-  <br/>
-
-  <img width="70%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&background=0D1117" alt="GitHub streak"/>
+| Area | Focus |
+|:---:|:---|
+| 📊 Data Science | Data Cleaning, Analysis & Visualization |
+| 🤖 Machine Learning | Predictive Modeling & Classification |
+| 🧠 Artificial Intelligence | Intelligent Problem Solving |
+| 🗄️ SQL & Databases | Data Management & Query Optimization |
+| 📈 Analytics | Finding Patterns & Insights |
 
 </div>
 
 ---
 
-## 🌷 Contribution Activity
+## 🚀 Featured Projects
 
 <div align="center">
 
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="GitHub activity graph"/>
+<a href="https://github.com/mdtaufaiq">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Projects-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+### 1. ♻️ AI-Based E-Waste Recovery & Material Intelligence System
+
+- AI/ML-based approach to electronic waste analysis.
+- Focus on material identification and recovery intelligence.
+- Designed around real-world e-waste management challenges.
+- **Tech:** Python, SQL, Machine Learning.
+
+### 2. 🏦 Credit Wise Loan Approval Prediction
+
+- Machine Learning project for loan approval prediction.
+- Data preprocessing and exploratory data analysis.
+- Classification-based predictive modeling.
+- **Tech:** Python, Pandas, NumPy, Scikit-learn.
+
+### 3. 📊 Chart System
+
+- Data visualization and chart-based analysis project.
+- Focus on presenting information through visual insights.
+- **Tech:** Python, Data Visualization.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mdtaufaiq&show_icons=true&hide_border=true&bg_color=071426&title_color=06B6D4&icon_color=8B5CF6&text_color=E2E8F0&include_all_commits=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdtaufaiq&layout=compact&hide_border=true&bg_color=071426&title_color=06B6D4&text_color=E2E8F0"/>
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=mdtaufaiq&theme=transparent&hide_border=true&background=071426&ring=06B6D4&fire=8B5CF6&currStreakLabel=06B6D4&sideLabels=E2E8F0&dates=94A3B8"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mdtaufaiq&bg_color=071426&color=06B6D4&line=2563EB&point=8B5CF6&area=true&hide_border=true"/>
 
 </div>
 
@@ -107,58 +162,33 @@
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/mdtaufaiq/mdtaufaiq/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 
 </div>
 
 <!--
-GitHub Action Setup:
+SNAKE ANIMATION SETUP:
+
 Create .github/workflows/snake.yml in your profile repository.
 
-Use the Platane/snk GitHub Action to generate the contribution snake
-and publish the output branch. Replace [YOUR_USERNAME] with your username.
+Configure Platane/snk GitHub Action to generate the contribution
+snake and publish the output branch.
+
+Enable the workflow and replace the output filename above
+if you choose a different output format.
 -->
 
 ---
 
-## 🚀 Featured Projects
+## 🌐 Connect With Me
 
 <div align="center">
 
-  <a href="https://github.com/[YOUR_USERNAME]/[PROJECT_1]">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_1]&theme=dark&hide_border=true&title_color=EF93C4&icon_color=FF69B4" alt="Project 1"/>
-  </a>
+<a href="https://github.com/mdtaufaiq">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
 
-  <a href="https://github.com/[YOUR_USERNAME]/[PROJECT_2]">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_2]&theme=dark&hide_border=true&title_color=EF93C4&icon_color=FF69B4" alt="Project 2"/>
-  </a>
-
-</div>
-
----
-
-## 💌 Connect With Me
-
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/[YOUR_X_USERNAME]">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-    <img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-  <a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-  <a href="mailto:[YOUR_EMAIL]">
-    <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+<!-- Add your verified social profile links here when available. -->
 
 </div>
 
@@ -166,12 +196,12 @@ and publish the output branch. Replace [YOUR_USERNAME] with your username.
 
 <div align="center">
 
-  ### 💗 Thanks for visiting my profile!
+### 💡 "Turning Curiosity Into Knowledge, and Knowledge Into Innovation."
 
-  <b>⭐ If you like my work, consider giving my repositories a star!</b>
+**Thanks for visiting my GitHub profile!**
 
-  <br/>
+⭐ Explore my repositories and follow my learning journey.
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=120&section=footer&animation=fadeIn" width="100%" alt="Pink waving footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:06B6D4,50:123B68,100:071426"/>
 
 </div>
