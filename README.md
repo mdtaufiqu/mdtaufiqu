@@ -1,158 +1,125 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0B1020,50:172554,100:2563EB&text=MD%20TAUFIQUE&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=COMPUTER%20SCIENCE%20%7C%20AI%20%26%20DATA%20SCIENCE&descSize=14&descAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:164E63,100:00F5D4&height=220&section=header&text=MD%20TAUFIQUE&fontSize=55&fontColor=F8FAFC&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=13&descColor=BAE6FD&descAlignY=60"/>
 
-# Md Taufique
+# MD TAUFIQUE
 
-### Aspiring Data Scientist | Machine Learning Enthusiast
+### Data Science & AI Developer
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Data+Science+%7C+Machine+Learning;Python+%7C+SQL+%7C+Data+Analytics;Building+Practical+AI+Solutions" alt="Typing animation"/>
-</p>
+**Turning Data Into Intelligence. Building Ideas Into Reality.**
 
-<a href="https://github.com/mdtaufaiq">
-  <img src="https://img.shields.io/badge/GitHub-m d taufaiq-111827?style=flat-square&logo=github" alt="GitHub"/>
-</a>
-<img src="https://img.shields.io/badge/Focus-Data%20Science-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Interest-AI%20%26%20ML-7C3AED?style=flat-square"/>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-080B14?style=for-the-badge&logo=github&logoColor=00F5D4)](https://github.com/mdtaufaiq)
+[![Python](https://img.shields.io/badge/Python-Developer-080B14?style=for-the-badge&logo=python&logoColor=00F5D4)](https://python.org)
 
 </div>
 
 ---
 
-## PROFILE
+## <img src="https://img.shields.io/badge/01-ABOUT%20ME-00F5D4?style=flat-square&labelColor=080B14"/>
 
-I am **Md Taufique**, a B.Tech Computer Science Engineering student specializing in **Artificial Intelligence and Data Science** at **Desh Bhagat University**.
+Hello! I'm **Md Taufique**, a B.Tech student specializing in Computer Science and Engineering (AI & Data Science) at **Desh Bhagat University**.
 
-I am interested in transforming data into meaningful insights and developing intelligent solutions using programming, statistical analysis, and machine learning.
+I am passionate about exploring data, developing machine learning models and creating intelligent solutions to real-world problems.
 
-I enjoy learning new technologies, solving problems, and applying theoretical knowledge through practical projects.
+- 🎓 B.Tech CSE — AI & Data Science
+- 🏫 Desh Bhagat University
+- 🧠 Interested in Data Science & Artificial Intelligence
+- 🐍 Python Programming and Data Analysis
+- 📊 Machine Learning & Data Visualization
+- 🚀 Focused on practical, real-world projects
 
-## EDUCATION
+---
 
-**Bachelor of Technology (B.Tech)**
+## <img src="https://img.shields.io/badge/02-TECHNICAL%20SKILLS-00F5D4?style=flat-square&labelColor=080B14"/>
 
-- Specialization: Computer Science Engineering (AI & Data Science)
-- Institution: Desh Bhagat University
+### Programming Languages
 
-## TECHNICAL SKILLS
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=00F5D4)
+![C++](https://img.shields.io/badge/C++-111827?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
+![SQL](https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=mysql&logoColor=00F5D4)
 
-<div align="center">
+### Data Science & Machine Learning
 
-**Programming Languages**
+![NumPy](https://img.shields.io/badge/NumPy-111827?style=flat-square&logo=numpy&logoColor=00F5D4)
+![Pandas](https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=00F5D4)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-111827?style=flat-square&logo=plotly&logoColor=38BDF8)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-111827?style=flat-square&logo=scikitlearn&logoColor=00F5D4)
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java&theme=dark"/>
+### Database & Tools
 
-**Data Science & Machine Learning**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![Jupyter](https://img.shields.io/badge/Jupyter-111827?style=flat-square&logo=jupyter&logoColor=00F5D4)
+![VS Code](https://img.shields.io/badge/VS%20Code-111827?style=flat-square&logo=visualstudiocode&logoColor=38BDF8)
+![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=00F5D4)
+![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=F8FAFC)
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow&theme=dark"/>
+---
 
-**Database & Developer Tools**
+## <img src="https://img.shields.io/badge/03-FEATURED%20PROJECTS-00F5D4?style=flat-square&labelColor=080B14"/>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,jupyter&theme=dark"/>
+### 01 — AI-Based E-Waste Recovery & Material Intelligence System
 
-**Web Technologies**
+An AI-powered project focused on e-waste classification, material identification and recovery intelligence.
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+**Technologies:** Python | Machine Learning | Data Science
 
-</div>
+### 02 — Credit Wise Loan Approval Prediction
 
-## AREAS OF INTEREST
+A machine learning project that analyzes applicant information to predict loan approval outcomes.
 
-- Data Analysis and Exploratory Data Analysis
-- Data Cleaning and Visualization
-- Machine Learning Algorithms
-- Predictive Analytics
-- Artificial Intelligence
-- SQL and Database Management
+**Technologies:** Python | Pandas | Machine Learning
 
-## FEATURED PROJECTS
+### 03 — Chart System
 
-### 01. AI-Based E-Waste Recovery & Material Intelligence System
+A data visualization project designed to transform data into meaningful graphical insights.
 
-An AI and Data Science-oriented project focused on electronic waste analysis, material recovery intelligence, and sustainable resource management.
+**Technologies:** Python | Data Visualization
 
-**Technologies:** Python · SQL · Machine Learning · Data Analysis
+---
 
-### 02. Credit Wise Loan Approval Prediction
-
-A machine learning project focused on analyzing applicant information and predicting loan approval outcomes using classification techniques.
-
-**Technologies:** Python · Pandas · NumPy · Scikit-learn
-
-### 03. Chart System
-
-A data visualization project focused on representing information through charts and graphical insights.
-
-**Technologies:** Python · Data Visualization
-
-### Explore My Repositories
+## <img src="https://img.shields.io/badge/04-GITHUB%20ANALYTICS-00F5D4?style=flat-square&labelColor=080B14"/>
 
 <div align="center">
 
-<a href="https://github.com/mdtaufaiq?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mdtaufaiq&show_icons=true&hide_border=true&bg_color=080B14&title_color=00F5D4&icon_color=38BDF8&text_color=E2E8F0"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdtaufaiq&layout=compact&hide_border=true&bg_color=080B14&title_color=00F5D4&text_color=E2E8F0"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=mdtaufaiq&hide_border=true&background=080B14&ring=00F5D4&fire=38BDF8&currStreakLabel=00F5D4&sideLabels=E2E8F0&dates=94A3B8"/>
 
 </div>
 
 ---
 
-## GITHUB ANALYTICS
+## <img src="https://img.shields.io/badge/05-CONTRIBUTION%20ACTIVITY-00F5D4?style=flat-square&labelColor=080B14"/>
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mdtaufaiq&show_icons=true&hide_border=true&bg_color=0B1020&title_color=60A5FA&icon_color=818CF8&text_color=CBD5E1"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdtaufaiq&layout=compact&hide_border=true&bg_color=0B1020&title_color=60A5FA&text_color=CBD5E1"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=mdtaufaiq&theme=tokyonight&hide_border=true&background=0B1020&ring=60A5FA&fire=818CF8&currStreakLabel=60A5FA"/>
-
-</div>
-
-## CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mdtaufaiq&bg_color=0B1020&color=CBD5E1&line=3B82F6&point=60A5FA&area=true&hide_border=true"/>
-
-</div>
-
-## CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mdtaufaiq/mdtaufaiq/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
-
-</div>
-
-<!--
-To enable the contribution snake:
-1. Create .github/workflows/snake.yml
-2. Configure the Platane/snk GitHub Action.
-3. Generate the SVG and publish it to the output branch.
--->
-
-## CONNECT
-
-<div align="center">
-
-<a href="https://github.com/mdtaufaiq">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-111827?style=for-the-badge&logo=github"/>
-</a>
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mdtaufaiq&bg_color=080B14&color=00F5D4&line=38BDF8&point=F8FAFC&area=true&hide_border=true)](https://github.com/mdtaufaiq)
 
 </div>
 
 ---
 
+## <img src="https://img.shields.io/badge/06-CURRENT%20FOCUS-00F5D4?style=flat-square&labelColor=080B14"/>
+
+- Deepening Python and SQL knowledge
+- Practicing Data Structures and Algorithms
+- Exploring Machine Learning algorithms
+- Developing practical Data Science projects
+
+---
+
 <div align="center">
 
-**Thank you for visiting my profile.**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:164E63,100:080B14&height=120&section=footer"/>
 
-*Learning continuously. Building intelligently. Growing professionally.*
+### LET'S LEARN. LET'S BUILD. LET'S INNOVATE.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2563EB,50:172554,100:0B1020"/>
+**Thanks for visiting my profile!**
+
+<sub>Designed with passion by Md Taufique</sub>
 
 </div>
